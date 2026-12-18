@@ -1,0 +1,34 @@
+[
+  {
+    "id": "md-partial-trajectory",
+    "kind": "case",
+    "domain": "md",
+    "title": "A shorter trajectory than planned",
+    "content": "A run summary lists a planned duration of 100 time units. The last verified frame is at 72. Report the observed endpoint and leave the rest of the interval unverified.",
+    "tags": ["trajectory", "duration", "completion", "output"]
+  },
+  {
+    "id": "md-empty-output",
+    "kind": "negative",
+    "domain": "md",
+    "title": "A file name cannot establish completion",
+    "content": "An output file exists but contains no readable frames. A file name or a submitted job record alone cannot establish that a trajectory completed.",
+    "tags": ["trajectory", "output", "completion", "empty"]
+  },
+  {
+    "id": "md-output-integrity",
+    "kind": "rule",
+    "domain": "md",
+    "title": "Keep the planned and observed endpoints separate",
+    "content": "Report the completion status, the last readable time and the unit as separate fields. Flag conflicting logs or overlapping output records for review.",
+    "tags": ["trajectory", "completion", "time", "integrity"]
+  },
+  {
+    "id": "md-completion-note",
+    "kind": "skill",
+    "domain": "md",
+    "title": "Summarize run completeness",
+    "content": "Using a supplied log summary and frame inventory, list the expected interval, observed interval, gaps and source files. Preserve uncertainty if the records disagree.",
+    "tags": ["trajectory", "completion", "output", "report"]
+  }
+]

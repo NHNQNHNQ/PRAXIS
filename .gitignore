@@ -1,0 +1,38 @@
+# Local environments and caches
+.venv/
+.idea/
+.vscode/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+
+# Private credentials and key material
+.aws/
+secrets*.json
+service-account*.json
+service_account*.json
+credentials.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Generated session output and packaging
+/runs/
+*.egg-info/
+/build/
+/dist/
+
+# Local application and compute-backend configuration
+/runtime_snapshot/
+/brains_snapshot/
+/praxis2/
+/brains/
+/frontend/
+/deploy/
+/config/

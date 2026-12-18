@@ -1,0 +1,41 @@
+PRAXIS-Suit Framework and Knowledge License
+
+Copyright (c) 2026 PRAXIS contributors. All rights reserved.
+
+Code
+----
+You may download, make local copies of, and run the code in this repository
+solely for your own non-commercial evaluation. Redistribution, sublicensing,
+commercial use, and deployment as a service require prior written permission
+from the relevant rights holders. No additional rights are granted by the
+installation instructions or examples.
+
+Knowledge records
+-----------------
+You may download, make local copies of, and use the records in knowledge/
+solely for your own local non-commercial evaluation. Redistribution,
+republication, inclusion in products or training datasets, and commercial use
+require prior written permission from the relevant rights holders.
+
+Scope
+-----
+These code terms cover the framework in src/, its tests and accompanying
+examples. The documentation in README.md and docs/ is available under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The earlier
+showcase example in repository history retains its Apache-2.0 license.
+
+These permissions apply only to materials included in this repository and
+only to rights held by their respective contributors. They do not grant
+access or rights to separately maintained PRAXIS implementations, knowledge
+packs, prompts, compute services, or other materials. Separately identified
+third-party materials and dependencies retain their own terms.
+
+Nothing in this notice limits rights required by applicable law or granted
+through GitHub's Terms of Service, including the platform's viewing and
+forking functionality when a repository is public. Additional permissions
+must be obtained from the relevant rights holders through the repository
+owner at https://github.com/NHNQNHNQ.
+
+The materials are provided as is, without warranties. To the extent permitted
+by applicable law, contributors are not liable for claims or damages arising
+from their use.

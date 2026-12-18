@@ -1,0 +1,34 @@
+[
+  {
+    "id": "protein-repeatability",
+    "kind": "case",
+    "domain": "protein",
+    "title": "Repeated predictions agree",
+    "content": "Several repeats from one model produce similar predictions. Report the agreement as repeatability under that model and identify which independent evidence, if any, was supplied.",
+    "tags": ["agreement", "prediction", "repeatability", "model"]
+  },
+  {
+    "id": "protein-independence",
+    "kind": "negative",
+    "domain": "protein",
+    "title": "Repeated runs do not create independent methods",
+    "content": "A table lists three runs of one model as three distinct methods. This exaggerates the diversity of evidence and obscures their shared assumptions.",
+    "tags": ["model", "agreement", "repeats", "independence"]
+  },
+  {
+    "id": "protein-evidence-level",
+    "kind": "rule",
+    "domain": "protein",
+    "title": "Separate consistency from validation",
+    "content": "Record model identity, run count and the definition of each comparison metric. Distinguish consistency among predictions from agreement with an independent observation.",
+    "tags": ["agreement", "prediction", "model", "validation"]
+  },
+  {
+    "id": "protein-repeat-summary",
+    "kind": "skill",
+    "domain": "protein",
+    "title": "Group reported comparisons by source",
+    "content": "From a prediction summary, group repeated runs under their model name and list comparisons across models separately. Identify any independent observations cited by the source.",
+    "tags": ["prediction", "agreement", "model", "report"]
+  }
+]

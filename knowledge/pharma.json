@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pharma-interval-width",
+    "kind": "case",
+    "domain": "pharma",
+    "title": "Two estimates share a point value",
+    "content": "Two example reports give the same estimate. One displays a narrow confidence interval and the other a wide interval. Preserve both intervals and their stated confidence levels when comparing precision.",
+    "tags": ["confidence", "interval", "estimate", "precision"]
+  },
+  {
+    "id": "pharma-interval-gap",
+    "kind": "negative",
+    "domain": "pharma",
+    "title": "Missing bounds cannot be read as zero uncertainty",
+    "content": "A report gives a point estimate with no interval. Copying that value into both bounds would imply a precision the report never measured.",
+    "tags": ["interval", "estimate", "missing", "uncertainty"]
+  },
+  {
+    "id": "pharma-interval-definition",
+    "kind": "rule",
+    "domain": "pharma",
+    "title": "Keep uncertainty attached to its estimate",
+    "content": "Retain the unit, population label, interval type, level and bounds provided by the source. Leave any missing field explicit. A standard error and a confidence interval have different meanings.",
+    "tags": ["confidence", "interval", "estimate", "uncertainty"]
+  },
+  {
+    "id": "pharma-interval-caption",
+    "kind": "skill",
+    "domain": "pharma",
+    "title": "Draft an uncertainty caption",
+    "content": "Given an existing estimate table, restate the estimate and its reported interval in the same units. Identify unreported bounds or confidence levels without inferring them.",
+    "tags": ["confidence", "interval", "estimate", "report"]
+  }
+]

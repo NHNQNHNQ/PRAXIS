@@ -1,0 +1,18 @@
+[
+  {
+    "id": "common-missing-input",
+    "kind": "rule",
+    "domain": "_common",
+    "title": "Name the missing input",
+    "content": "When a required input or capability is unavailable, name the gap. Ask for the missing item or describe the part that can still be checked. Leave the result unreported until the gap is resolved.",
+    "tags": ["inputs", "missing", "availability"]
+  },
+  {
+    "id": "common-result-origin",
+    "kind": "rule",
+    "domain": "_common",
+    "title": "Separate examples from computed results",
+    "content": "Label illustrative values as examples. Only attribute an output to a tool when its successful call is recorded for this task. Keep the distinction between observation, prediction and interpretation visible.",
+    "tags": ["provenance", "evidence", "calculation"]
+  }
+]

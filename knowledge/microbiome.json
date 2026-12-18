@@ -1,0 +1,34 @@
+[
+  {
+    "id": "microbiome-relative-share",
+    "kind": "case",
+    "domain": "microbiome",
+    "title": "A larger share in a smaller total",
+    "content": "In two illustrative tables an entry contributes 10 of 100 counts and then 10 of 50. Its share rises from 10% to 20% while its recorded count stays at 10.",
+    "tags": ["relative", "abundance", "share", "denominator"]
+  },
+  {
+    "id": "microbiome-absolute-claim",
+    "kind": "negative",
+    "domain": "microbiome",
+    "title": "A proportion alone cannot establish an absolute change",
+    "content": "A doubling of relative abundance does not establish a doubling of absolute quantity. The total and the other components can also change.",
+    "tags": ["relative", "abundance", "absolute", "proportion"]
+  },
+  {
+    "id": "microbiome-composition",
+    "kind": "rule",
+    "domain": "microbiome",
+    "title": "Name the denominator",
+    "content": "Distinguish proportions, observed counts and independently measured absolute quantities. State the denominator used for each share and flag comparisons with incompatible definitions.",
+    "tags": ["relative", "abundance", "denominator", "composition"]
+  },
+  {
+    "id": "microbiome-composition-note",
+    "kind": "skill",
+    "domain": "microbiome",
+    "title": "Review a composition caption",
+    "content": "From a supplied table and caption, identify the numerator, denominator and unit of each reported change. Mark claims about absolute amounts that lack corresponding measurements.",
+    "tags": ["relative", "abundance", "share", "report"]
+  }
+]

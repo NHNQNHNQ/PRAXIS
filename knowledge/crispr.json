@@ -1,0 +1,34 @@
+[
+  {
+    "id": "crispr-version-history",
+    "kind": "case",
+    "domain": "crispr",
+    "title": "An ambiguous version in an archived report",
+    "content": "An archived report calls a resource 'latest'. Its supplement names a release, but the original export has no version field. Attribute the release to the supplement and leave the export version unknown.",
+    "tags": ["version", "release", "archive", "source"]
+  },
+  {
+    "id": "crispr-moving-label",
+    "kind": "negative",
+    "domain": "crispr",
+    "title": "Today's release cannot date an old result",
+    "content": "Replacing an unspecified historical version with the current version changes the record. A retrieval date alone cannot establish which release produced a result.",
+    "tags": ["version", "release", "date", "archive"]
+  },
+  {
+    "id": "crispr-version-scope",
+    "kind": "rule",
+    "domain": "crispr",
+    "title": "Keep release labels attached to their sources",
+    "content": "Distinguish the version cited in the text from the version recorded in the original output. Preserve conflicts instead of resolving them by recency.",
+    "tags": ["version", "source", "release", "metadata"]
+  },
+  {
+    "id": "crispr-release-note",
+    "kind": "skill",
+    "domain": "crispr",
+    "title": "Build a version note",
+    "content": "For each source, quote its resource label and version exactly as supplied. Return a short list of dated, missing and conflicting version fields.",
+    "tags": ["version", "release", "source", "report"]
+  }
+]

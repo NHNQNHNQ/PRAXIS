@@ -1,0 +1,34 @@
+[
+  {
+    "id": "enzyme-confidence-origin",
+    "kind": "case",
+    "domain": "enzyme",
+    "title": "One column label has two meanings",
+    "content": "Two structure files contain a column labeled B-factor. The prediction report states that it stores pLDDT there. The experimental file uses the field for its original purpose. Preserve the two definitions.",
+    "tags": ["confidence", "plddt", "column", "provenance"]
+  },
+  {
+    "id": "enzyme-confidence-confusion",
+    "kind": "negative",
+    "domain": "enzyme",
+    "title": "A plausible number cannot identify a metric",
+    "content": "An unlabeled column happens to contain numbers in the usual pLDDT range. Its range alone cannot establish that the values represent prediction confidence.",
+    "tags": ["confidence", "plddt", "metadata", "column"]
+  },
+  {
+    "id": "enzyme-confidence-metadata",
+    "kind": "rule",
+    "domain": "enzyme",
+    "title": "Read the metric declaration",
+    "content": "Use the label pLDDT only when the prediction metadata declares that meaning. Keep experimental displacement parameters separate from confidence scores.",
+    "tags": ["confidence", "plddt", "metadata", "definition"]
+  },
+  {
+    "id": "enzyme-column-dictionary",
+    "kind": "skill",
+    "domain": "enzyme",
+    "title": "Create a field dictionary",
+    "content": "From existing file descriptions, list each column, the declared metric, its source and the scope of its values. Leave any undocumented metric unresolved.",
+    "tags": ["confidence", "column", "metadata", "report"]
+  }
+]

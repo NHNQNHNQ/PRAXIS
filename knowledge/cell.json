@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cell-agreement",
+    "kind": "case",
+    "domain": "cell",
+    "title": "Two readers of the same image",
+    "content": "Two image analysis reports count the same objects in the center of a field and disagree along its border. Report agreement in the center and identify the border as unresolved.",
+    "tags": ["image", "agreement", "counts", "border"]
+  },
+  {
+    "id": "cell-selective-reporting",
+    "kind": "negative",
+    "domain": "cell",
+    "title": "A convenient count hides disagreement",
+    "content": "Keeping only the larger of two counts because it fits an expected trend conceals a discrepancy. Retain both original counts and their method labels.",
+    "tags": ["counts", "disagreement", "image", "bias"]
+  },
+  {
+    "id": "cell-comparability",
+    "kind": "rule",
+    "domain": "cell",
+    "title": "Match the region before comparing counts",
+    "content": "Check that the methods describe the same image, region and object definition. A count for the whole image and a count for a crop have different denominators.",
+    "tags": ["image", "region", "agreement", "counts"]
+  },
+  {
+    "id": "cell-comparison-note",
+    "kind": "skill",
+    "domain": "cell",
+    "title": "Write a comparison note",
+    "content": "Given two labeled image summaries, list the shared region, each count and the unresolved differences. Mark any missing region description as unknown.",
+    "tags": ["image", "counts", "comparison", "report"]
+  }
+]

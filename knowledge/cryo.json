@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cryo-map-scope",
+    "kind": "case",
+    "domain": "cryo",
+    "title": "A map summary and a local observation",
+    "content": "A map report provides one global resolution estimate and highlights a region with weaker detail. Describe the regional observation separately. The global estimate remains a map-level summary.",
+    "tags": ["map", "resolution", "local", "global"]
+  },
+  {
+    "id": "cryo-local-overclaim",
+    "kind": "negative",
+    "domain": "cryo",
+    "title": "A global number cannot fill a local field",
+    "content": "Copying the overall map resolution into every regional row creates local values that the report never supplied. Mark those fields as unreported.",
+    "tags": ["resolution", "map", "region", "local"]
+  },
+  {
+    "id": "cryo-metric-scope",
+    "kind": "rule",
+    "domain": "cryo",
+    "title": "Attach validation metrics to the right object",
+    "content": "For each validation metric, state whether it describes a map, a region, a model or agreement between a map and a model. Preserve its stated unit and definition.",
+    "tags": ["map", "validation", "resolution", "metric"]
+  },
+  {
+    "id": "cryo-validation-index",
+    "kind": "skill",
+    "domain": "cryo",
+    "title": "Index reported validation evidence",
+    "content": "Given a validation summary, return a table with the object, metric, reported value, unit and source location. Keep planned checks separate from completed checks.",
+    "tags": ["map", "validation", "report", "resolution"]
+  }
+]

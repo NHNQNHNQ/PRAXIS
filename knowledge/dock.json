@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dock-score-context",
+    "kind": "case",
+    "domain": "dock",
+    "title": "A high score and an unresolved quality check",
+    "content": "An exported prediction is ranked first. Its quality report lists a failed geometry check. Preserve both observations so that the ranking and the outstanding flag are visible together.",
+    "tags": ["score", "geometry", "quality", "ranking"]
+  },
+  {
+    "id": "dock-missing-check",
+    "kind": "negative",
+    "domain": "dock",
+    "title": "An empty quality column is ambiguous",
+    "content": "An empty validation column could mean the check was skipped or its result was lost. Assigning a pass on the strength of a prediction score hides that uncertainty.",
+    "tags": ["score", "quality", "validation", "missing"]
+  },
+  {
+    "id": "dock-score-boundary",
+    "kind": "rule",
+    "domain": "dock",
+    "title": "Separate ranking from validation",
+    "content": "Keep a model score, the results of independent quality checks and any experimental observation in separate fields. A rank by itself establishes only the order assigned by the model.",
+    "tags": ["score", "ranking", "quality", "validation"]
+  },
+  {
+    "id": "dock-review-summary",
+    "kind": "skill",
+    "domain": "dock",
+    "title": "Annotate an existing prediction report",
+    "content": "For each labeled item, preserve the score name and rank. List checks as passed, failed or unreported using the supplied report, and retain any recorded reason.",
+    "tags": ["score", "quality", "report", "ranking"]
+  }
+]

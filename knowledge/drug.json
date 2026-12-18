@@ -1,0 +1,34 @@
+[
+  {
+    "id": "drug-record-identity",
+    "kind": "case",
+    "domain": "drug",
+    "title": "The same display name appears twice",
+    "content": "Two catalog rows share a display name but carry distinct persistent identifiers. Preserve both rows and their source catalogs while the identity conflict is unresolved.",
+    "tags": ["identifier", "identity", "catalog", "name"]
+  },
+  {
+    "id": "drug-alias-collision",
+    "kind": "negative",
+    "domain": "drug",
+    "title": "A matching alias can conceal a mismatch",
+    "content": "A table join based only on a common alias can silently attach one record's annotations to another. Flag a conflicting identifier before grouping the rows.",
+    "tags": ["identifier", "alias", "name", "conflict"]
+  },
+  {
+    "id": "drug-identifier-scope",
+    "kind": "rule",
+    "domain": "drug",
+    "title": "Keep identifier namespaces visible",
+    "content": "Store the database name alongside its identifier. Distinguish an unavailable cross-reference from a confirmed mismatch and retain the original label.",
+    "tags": ["identifier", "identity", "database", "source"]
+  },
+  {
+    "id": "drug-identity-note",
+    "kind": "skill",
+    "domain": "drug",
+    "title": "Prepare an identity discrepancy note",
+    "content": "Given existing catalog entries, list their display names, source-qualified identifiers and unresolved differences. Report which fields support a match and which remain unknown.",
+    "tags": ["identifier", "catalog", "identity", "report"]
+  }
+]

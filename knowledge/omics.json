@@ -1,0 +1,34 @@
+[
+  {
+    "id": "numeric-summary",
+    "kind": "case",
+    "domain": "omics",
+    "title": "Traceable summaries of numeric measurements",
+    "content": "A measurement export lists five observations in a single unit. Keep the values, unit and sample label with the count, arithmetic mean, minimum and maximum so another reader can check the summary.",
+    "tags": ["numeric", "measurements", "summary", "provenance"]
+  },
+  {
+    "id": "empty-input",
+    "kind": "negative",
+    "domain": "omics",
+    "title": "An empty input has no measured mean",
+    "content": "An empty list of measurements is different from a list containing a measured zero. Request the missing values before reporting a numeric summary.",
+    "tags": ["numeric", "measurements", "summary", "missing"]
+  },
+  {
+    "id": "report-tool-evidence",
+    "kind": "rule",
+    "domain": "omics",
+    "title": "Preserve the input behind a measurement summary",
+    "content": "Retain the measurement source, units and any exclusions. When group and batch labels coincide, describe the observed summary without attributing the difference to the group alone.",
+    "tags": ["measurements", "summary", "batch", "provenance"]
+  },
+  {
+    "id": "summarize-measurements",
+    "kind": "skill",
+    "domain": "omics",
+    "title": "Summarize a numeric vector",
+    "content": "Use the registered summarize_numbers tool with the supplied measurements in a common unit. Report the count, mean, minimum and maximum alongside the call ID. The calculation describes the supplied values only.",
+    "tags": ["summarize", "measurements", "numeric", "summary"]
+  }
+]

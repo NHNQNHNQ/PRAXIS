@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "praxis-suit"
+version = "0.1.0"
+description = "Scientific agents with structured memory, governed tools, and traceable execution"
+readme = "README.md"
+license = "LicenseRef-PRAXIS-Suit"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+praxis = "praxis.cli:main"
+
+[project.urls]
+Homepage = "https://www.biopraxis.cn"
+Repository = "https://github.com/NHNQNHNQ/PRAXIS"
+Issues = "https://github.com/NHNQNHNQ/PRAXIS/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

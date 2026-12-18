@@ -1,0 +1,34 @@
+[
+  {
+    "id": "synth-equal-means",
+    "kind": "case",
+    "domain": "synth",
+    "title": "Different distributions share a mean",
+    "content": "The illustrative readings [2, 2, 8, 8] and [5, 5, 5, 5] both average to 5. The first set has two distinct groups of readings, while the second is constant.",
+    "tags": ["mean", "distribution", "average", "groups"]
+  },
+  {
+    "id": "synth-hidden-spread",
+    "kind": "negative",
+    "domain": "synth",
+    "title": "An average can hide distinct groups",
+    "content": "Describing every observation as typical of the mean implies a uniformity that an aggregate value cannot establish. A mean alone gives no evidence for the number of modes.",
+    "tags": ["mean", "distribution", "average", "spread"]
+  },
+  {
+    "id": "synth-summary-scope",
+    "kind": "rule",
+    "domain": "synth",
+    "title": "State which level the summary describes",
+    "content": "Differentiate a population average from individual observations. Reserve claims about the shape of a distribution for records containing evidence of that shape.",
+    "tags": ["mean", "distribution", "population", "average"]
+  },
+  {
+    "id": "synth-caption-review",
+    "kind": "skill",
+    "domain": "synth",
+    "title": "Check a distribution caption",
+    "content": "Given an existing summary and its caption, label each statement as describing the mean, spread or shape. Flag shape claims supported only by an aggregate mean.",
+    "tags": ["mean", "distribution", "caption", "report"]
+  }
+]

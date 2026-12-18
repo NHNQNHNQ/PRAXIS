@@ -1,0 +1,34 @@
+[
+  {
+    "id": "immuno-label-detail",
+    "kind": "case",
+    "domain": "immuno",
+    "title": "Two reports use different label precision",
+    "content": "A summary displays a shortened HLA label while an appendix retains additional fields. Keep the original strings side by side and cite the source of each level of detail.",
+    "tags": ["label", "precision", "hla", "source"]
+  },
+  {
+    "id": "immuno-unreported-fields",
+    "kind": "negative",
+    "domain": "immuno",
+    "title": "A common label expansion adds information",
+    "content": "Completing an abbreviated label with the most common suffix invents precision. The missing fields must stay unknown unless a source provides them.",
+    "tags": ["label", "precision", "hla", "missing"]
+  },
+  {
+    "id": "immuno-label-integrity",
+    "kind": "rule",
+    "domain": "immuno",
+    "title": "Preserve the original notation",
+    "content": "Keep all supplied fields, suffixes and the named reference release. Where two sources differ, state the disagreement without silently rewriting either label.",
+    "tags": ["label", "precision", "hla", "version"]
+  },
+  {
+    "id": "immuno-label-ledger",
+    "kind": "skill",
+    "domain": "immuno",
+    "title": "Compare reported labels",
+    "content": "For each existing record, list the original label, its reported precision, the reference release and the source. Flag any precision that was lost in a summary.",
+    "tags": ["label", "precision", "hla", "report"]
+  }
+]
